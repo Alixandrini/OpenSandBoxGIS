@@ -35,3 +35,44 @@ python scripts/calibrate_d415_projector.py
 
 # Step 2: Launch real-time tangible elevation & contour projection
 python scripts/run_sandbox.py
+```
+## Hardware Setup
+Depth Camera: Intel RealSense D415 (or compatible RGB-D sensor)
+
+Projector: Standard short-throw or fixed LED projector (tested with Havit PJ208)
+
+Compute: Python 3.10+ on Linux or Windows
+
+## Ecosystem & Impact
+OpenTangibleGIS is actively used for:
+
+Open Science & Research: Supported by national research funding (CNPq) investigating tangible interfaces for GIS.
+
+Teaching & Extension: Serving as an open educational resource for Cartographic Engineering, Surveying, and Civil Engineering courses.
+
+Participatory Mapping: Enabling non-technical stakeholders and local communities to intuitively visualize terrain, watersheds, and urban interventions.
+
+## Roadmap
+[ ] Direct live-link plugin for QGIS (streaming terrain changes as live raster layers)
+
+[ ] WebXR / 3D browser mirror mode
+
+[ ] Hydrological runoff & flood simulation overlay
+
+[ ] Standardized Docker / Conda environment for one-click setup
+
+## Contributing
+Contributions are welcome! Whether you are improving calibration accuracy, adding new colormaps, or porting to new depth sensors, please open an Issue or submit a Pull Request.
+
+## Citation & License
+If you use this software in your research or teaching, please cite:
+```
+@software{alixandrini_opentangiblegis_2026,
+  author = {Alixandrini Jr., Mauro José},
+  title  = {OpenTangibleGIS: Open-Source Tangible Interfaces for GIS},
+  year   = {2026},
+  url    = {[https://github.com/SEU_USUARIO/OpenTangibleGIS](https://github.com/SEU_USUARIO/OpenTangibleGIS)}
+}
+```
+
+**Released under the MIT License.**
