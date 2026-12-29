@@ -15,10 +15,13 @@ Geospatial data is traditionally trapped behind flat screens. **OpenTangibleGIS*
 Developed at the **Laboratory of Photogrammetry and Remote Sensing (LabFSR / UFBA)**, this project aims to make spatial cognition, hydrology, and cartographic modeling accessible to classrooms, public agencies, and the open-source geospatial community without proprietary software lock-in.
 
 ## Key Features
-* **Inverted Pinhole Projector Calibration:** Automated asymmetric-circles calibration pipeline aligning Intel RealSense D415 RGB-depth streams with standard LED projectors.
+## Key Features
+* **Inverted Pinhole Projector Calibration:** Automated asymmetric-circles calibration pipeline aligning Intel RealSense D415 RGB-depth streams with standard LED projectors (`calib_d415_pj208.npz`).
 * **Vectorized Real-Time Heatmaps & Contours:** Low-latency elevation colormaps and dynamic black contour lines computed with NumPy/OpenCV.
+* **Shallow Water Simulation (`WaterSimulator`):** Fully vectorized 2D **Virtual Pipe Model** running in real time on CPU to compute surface runoff, pooling, and drainage across physical terrain changes.
+* **Hydraulic Erosion & Deposition:** Tracks flow velocity, local slope, and suspended sediment to render **turbid/muddy water** in real time, plus an instant diagnostic overlay highlighting **erosion (red)** and **deposition/silting (green)** zones.
+* **Hand Detection as Rain Cloud:** Depth-thresholding automatically detects a user's hand hovering above the sand to trigger localized rainfall with immediate visual feedback.
 * **GIS-Ready Architecture:** Designed to interoperate with open geospatial ecosystems such as **QGIS**, **CloudCompare**, and standard `.ply` / raster exports.
-* **Low-Cost & Reproducible:** Built around accessible hardware (e.g., RealSense D415, Havit PJ208 or equivalent projector) to empower universities and labs worldwide.
 
 ## Quick Start
 
