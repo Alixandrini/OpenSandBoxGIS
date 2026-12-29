@@ -24,7 +24,7 @@ Developed at the **Laboratory of Photogrammetry and Remote Sensing (LabFSR / UFB
 
 ```bash
 # Clone the repository
-git clone [https://github.com/SEU_USUARIO/OpenTangibleGIS.git](https://github.com/SEU_USUARIO/OpenTangibleGIS.git)
+git clone [https://github.com/Alixandrini/OpenTangibleGIS.git](https://github.com/SEU_USUARIO/OpenTangibleGIS.git)
 cd OpenTangibleGIS
 
 # Install dependencies
@@ -71,7 +71,7 @@ If you use this software in your research or teaching, please cite:
   author = {Alixandrini Jr., Mauro José},
   title  = {OpenTangibleGIS: Open-Source Tangible Interfaces for GIS},
   year   = {2026},
-  url    = {[https://github.com/SEU_USUARIO/OpenTangibleGIS](https://github.com/SEU_USUARIO/OpenTangibleGIS)}
+  url    = {[https://github.com/Alixandrini/OpenTangibleGIS](https://github.com/SEU_USUARIO/OpenTangibleGIS)}
 }
 ```
 
